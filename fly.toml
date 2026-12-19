@@ -1,10 +1,10 @@
-# fly.toml app configuration file generated for priyanshu on 2026-12-19T20:48:19Z
+# fly.toml app configuration file generated for priyanshu on 2026-12-19T20:54:22Z
 #
 # See https://docs.fly.io/reference/configuration for information about how to use this file.
 #
 
 app = 'priyanshu'
-primary_region = 'nrt'
+primary_region = 'maa'
 
 [build]
 
